@@ -6,8 +6,11 @@ status: "Laufend · Diplomarbeit"
 zeitraum: "Schuljahr 2026/27, Abgabe 07.04.2027"
 team: "Mario Harrer, Philipp Stadler"
 rolle: "Projektleiter, Bildverarbeitung, Spiellogik, Frontend"
-bild: "/bilder/projekte/bullseyeblick.jpg"
-bildtext: "Prototyp von BullseyeBlick"
+bilder:
+  - datei: "/bilder/projekte/Dart.png"
+    text: "Web-App: Spielansicht mit Punktestand und interaktiver Dartscheibe"
+  - datei: "/bilder/projekte/Dart2.jpeg"
+    text: "Prototyp: Dartscheibe mit drei Kameras"
 technologien: ["Java", "Quarkus", "Python", "OpenCV", "SAM 2", "JavaScript", "HTML/CSS", "WebSockets", "Docker"]
 repo: "https://github.com/MarioHarrer/DartAutoscoring"
 repohinweis: ""

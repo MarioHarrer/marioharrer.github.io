@@ -6,8 +6,9 @@ status: "Abgeschlossen · Schulprojekt"
 zeitraum: "Schuljahr 2025/26"
 team: "Teamprojekt"
 rolle: "Frontend und Backend"
-bild: "/bilder/projekte/campusmanager.jpg"
-bildtext: "Kalenderansicht im CampusManager"
+bilder:
+  - datei: "/bilder/projekte/Campus.png"
+    text: "Kalenderansicht im CampusManager"
 technologien: ["Angular", "TypeScript", "Tailwind CSS", "NestJS", "TypeORM", "PostgreSQL", "Keycloak", "Docker", "Figma"]
 repo: "https://github.com/MarioHarrer/CampusManager"
 repohinweis: ""

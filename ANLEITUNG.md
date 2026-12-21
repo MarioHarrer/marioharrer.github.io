@@ -5,12 +5,7 @@ Diese Datei ist nur für dich. Lösche sie, bevor du das Repository öffentlich 
 ## 1. Was du noch selbst ergänzen musst
 
 - [ ] **E-Mail-Adresse** in `hugo.toml` bei `email` eintragen (steht auf Kontakt und Impressum).
-- [ ] **Screenshots/Fotos** für jedes Projekt speichern, Breite ca. 1200 px, als JPG:
-  - `static/bilder/projekte/bullseyeblick.jpg` (Foto vom Prototyp oder der Web-App)
-  - `static/bilder/projekte/schuelercheckin.jpg`
-  - `static/bilder/projekte/drohnenprojekt.jpg`
-  - `static/bilder/projekte/campusmanager.jpg`
-  Sobald eine Datei da ist, erscheint das Bild automatisch auf der Karte und der Projektseite.
+- [x] **Screenshots/Fotos** liegen in `static/bilder/projekte/`. Welche Bilder in welcher Reihenfolge erscheinen, steht in der jeweiligen Projektdatei in `content/projekte/` unter `bilder:`. Das erste Bild erscheint auch auf der Projektkarte.
 - [ ] Optional: **Foto von dir** als `static/bilder/mario.jpg` und in `content/_index.md` bei `bild:` eintragen.
 - [ ] **Teamnamen** bei SchülerCheckIn, Drohnenprojekt und CampusManager eintragen (Feld `team:`), und deine Teamkollegen fragen, ob du die Projekte zeigen darfst.
 - [ ] **Diplomarbeit:** mit den Betreuern klären, ob das Repository öffentlich verlinkt werden darf. Wenn nicht: `repo:` leer lassen und bei `repohinweis:` „Der Code ist nicht öffentlich.“ schreiben.

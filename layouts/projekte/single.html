@@ -8,7 +8,9 @@
     {{ with .Params.team }}<div><dt>Team</dt><dd>{{ . }}</dd></div>{{ end }}
     {{ with .Params.rolle }}<div><dt>Meine Rolle</dt><dd>{{ . }}</dd></div>{{ end }}
   </dl>
-  {{ with .Params.bild }}{{ if fileExists (path.Join "static" .) }}<figure><img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="{{ $.Params.bildtext | default $.Title }}">{{ with $.Params.bildtext }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
+  {{ range .Params.bilder }}{{ if fileExists (path.Join "static" .datei) }}
+  <figure><img src="{{ strings.TrimPrefix "/" .datei | relURL }}" alt="{{ .text | default $.Title }}" loading="lazy">{{ with .text }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+  {{ end }}{{ end }}
   {{ .Content }}
   {{ with .Params.technologien }}
   <h2>Technologien</h2>

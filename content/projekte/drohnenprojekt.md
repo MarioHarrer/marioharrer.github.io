@@ -6,8 +6,11 @@ status: "Abgeschlossen · Schulprojekt"
 zeitraum: "Schuljahr 2025/26"
 team: "Teamprojekt"
 rolle: "Frontend"
-bild: "/bilder/projekte/drohnenprojekt.jpg"
-bildtext: "Dashboard mit Live-Bild und Steuerung"
+bilder:
+  - datei: "/bilder/projekte/Drohnen.png"
+    text: "Startseite: Drohne verbinden und Steuerung auswählen"
+  - datei: "/bilder/projekte/Drohnen2.png"
+    text: "Steuerungs-Zentrale mit Telemetrie, Videobereich und Flugroute"
 technologien: ["Angular", "TypeScript", "HTML/CSS", "WebSockets", "Python", "FastAPI", "MariaDB", "Docker"]
 repo: "https://github.com/stadlerp16/Drohnenprojekt"
 repohinweis: "Das Repository liegt beim Account meines Teamkollegen. Meine Arbeit ist im Branch „Mario“."

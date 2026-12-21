@@ -57,7 +57,7 @@ h2 { margin-top: 2.5rem; font-size: 1.5rem; }
 
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
 .card { background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
-.card img { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
+.card img { aspect-ratio: 16 / 9; object-fit: cover; object-position: top; width: 100%; border-bottom: 1px solid var(--linie); }
 .card-body { padding: 1rem 1.1rem 1.2rem; }
 .card h3 { margin: .25rem 0 .5rem; font-size: 1.15rem; }
 .card h3 a { color: var(--text); text-decoration: none; }
