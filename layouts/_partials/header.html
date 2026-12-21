@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="{{ site.Home.RelPermalink }}" aria-label="Startseite">
+      <span class="logo-dot" aria-hidden="true"></span>{{ site.Params.name }}
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        {{- $current := . }}
+        {{- range site.Menus.main }}
+        <li><a href="{{ .URL }}"{{ if or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+  </div>
+</header>

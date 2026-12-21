@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© {{ now.Year }} {{ site.Params.name }} · {{ site.Params.wohnort }}</p>
+    <p>
+      <a href="{{ (site.GetPage "/kontakt").RelPermalink }}">Kontakt</a> ·
+      <a href="{{ (site.GetPage "/impressum").RelPermalink }}">Impressum &amp; Datenschutz</a> ·
+      <a href="{{ site.Params.github }}" rel="noopener">GitHub</a>
+    </p>
+    <p class="muted">Erstellt mit Hugo · ohne Cookies und ohne Tracker</p>
+  </div>
+</footer>

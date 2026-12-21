@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="prose">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <ul>
+    <li><strong>E-Mail:</strong> <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li>
+    <li><strong>GitHub:</strong> <a href="{{ site.Params.github }}" rel="noopener">{{ strings.TrimPrefix "https://" site.Params.github }}</a></li>
+    <li><strong>Wohnort:</strong> {{ site.Params.wohnort }}</li>
+  </ul>
+</article>
+{{ end }}

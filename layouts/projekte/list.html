@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="prose">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</div>
+<div class="cards">
+  {{ range .Pages.ByWeight }}{{ partial "projektkarte.html" . }}{{ end }}
+</div>
+{{ end }}

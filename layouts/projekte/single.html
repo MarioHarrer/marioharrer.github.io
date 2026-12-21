@@ -1,0 +1,21 @@
+{{ define "main" }}
+<article class="prose projekt">
+  <p class="back"><a href="{{ (site.GetPage "/projekte").RelPermalink }}">← Alle Projekte</a></p>
+  <h1>{{ .Title }}</h1>
+  <dl class="facts">
+    {{ with .Params.status }}<div><dt>Status</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{ with .Params.zeitraum }}<div><dt>Zeitraum</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{ with .Params.team }}<div><dt>Team</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{ with .Params.rolle }}<div><dt>Meine Rolle</dt><dd>{{ . }}</dd></div>{{ end }}
+  </dl>
+  {{ with .Params.bild }}{{ if fileExists (path.Join "static" .) }}<figure><img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="{{ $.Params.bildtext | default $.Title }}">{{ with $.Params.bildtext }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
+  {{ .Content }}
+  {{ with .Params.technologien }}
+  <h2>Technologien</h2>
+  <ul class="chips">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+  {{ end }}
+  <h2>Code</h2>
+  {{ with .Params.repo }}<p><a class="btn" href="{{ . }}" rel="noopener">Repository auf GitHub ansehen</a></p>{{ end }}
+  {{ with .Params.repohinweis }}<p class="muted">{{ . }}</p>{{ end }}
+</article>
+{{ end }}

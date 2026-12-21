@@ -1,0 +1,45 @@
+# Konfiguration der Portfolio-Seite (Hugo)
+baseURL = "https://marioharrer.github.io/"
+locale = "de-AT"
+defaultContentLanguage = "de"
+title = "Mario Harrer – Portfolio"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  name = "Mario Harrer"
+  untertitel = "Informatik-Schüler an der HTL Pongau · Abschluss 2027"
+  beschreibung = "Portfolio von Mario Harrer: Projekte, Ausbildung, Praktika und Ziele."
+  # TODO: deine E-Mail-Adresse eintragen (am besten eine eigene, keine Schuladresse)
+  email = "mario.harrer438@gmail.com"
+  github = "https://github.com/MarioHarrer"
+  wohnort = "Mühlbach am Hochkönig, Österreich"
+
+[menus]
+  [[menus.main]]
+    name = "Über mich"
+    pageRef = "/ueber-mich"
+    weight = 10
+  [[menus.main]]
+    name = "Ausbildung"
+    pageRef = "/ausbildung"
+    weight = 20
+  [[menus.main]]
+    name = "Projekte"
+    pageRef = "/projekte"
+    weight = 30
+  [[menus.main]]
+    name = "Zertifikate"
+    pageRef = "/zertifikate"
+    weight = 40
+  [[menus.main]]
+    name = "Ziele"
+    pageRef = "/ziele"
+    weight = 50
+  [[menus.main]]
+    name = "Kontakt"
+    pageRef = "/kontakt"
+    weight = 60
+
+[markup.goldmark.renderer]
+  unsafe = false

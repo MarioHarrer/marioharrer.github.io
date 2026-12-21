@@ -1,0 +1,9 @@
+<article class="card">
+  {{ with .Params.bild }}{{ if fileExists (path.Join "static" .) }}<img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" loading="lazy">{{ end }}{{ end }}
+  <div class="card-body">
+    <p class="tag">{{ .Params.status }}</p>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p>{{ .Params.kurz }}</p>
+    {{ with .Params.technologien }}<ul class="chips">{{ range first 5 . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+  </div>
+</article>
