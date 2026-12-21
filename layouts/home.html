@@ -8,16 +8,4 @@
 <div class="prose">
   {{ .Content }}
 </div>
-<p class="buttons">
-  <a class="btn" href="{{ (site.GetPage "/projekte").RelPermalink }}">Projekte ansehen</a>
-  <a class="btn btn-ghost" href="{{ (site.GetPage "/kontakt").RelPermalink }}">Kontakt aufnehmen</a>
-</p>
-<section>
-  <h2>Projekte</h2>
-  <div class="cards">
-    {{ range (where site.RegularPages "Section" "projekte").ByWeight }}
-      {{ partial "projektkarte.html" . }}
-    {{ end }}
-  </div>
-</section>
 {{ end }}
