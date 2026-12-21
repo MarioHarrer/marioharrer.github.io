@@ -24,3 +24,7 @@ Danach ist die Seite unter http://localhost:1313 erreichbar und lädt bei jeder 
 ## Datenschutz
 
 Keine Cookies, keine Tracker, keine Schriftarten oder Skripte von fremden Servern (es wird die Systemschrift verwendet).
+
+## KI-Einsatz
+
+Beim Hugo-Grundgerüst, bei Textentwürfen und bei Anpassungen am Design habe ich Claude (KI) verwendet. Die Inhalte habe ich geprüft und überarbeitet.
