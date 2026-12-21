@@ -59,7 +59,7 @@ Der Auftrag sagt: „Die Texte über euch schreibt ihr selbst.“ Diese Stellen 
 ## 6. Notizen für die Kurzpräsentation
 
 - **Seite zeigen und ein Projekt erklären:** am besten BullseyeBlick (Homographie, manuelle Korrektur als Plan für Fehlerfälle).
-- **Warum Hugo:** ein einziges Programm ohne Abhängigkeiten, sehr schneller Build, große Community, aktive Entwicklung (aktuelle Version 0.172, regelmäßige Releases). Statt eines fertigen Themes eigene Templates, damit die Seite eine persönliche Note hat (Dartscheiben-Farben).
+- **Warum Hugo:** ein einziges Programm ohne Abhängigkeiten, sehr schneller Build, große Community, aktive Entwicklung (aktuelle Version 0.172, regelmäßige Releases). Statt eines fertigen Themes eigene Templates, damit die Seite eine persönliche Note hat (schlichtes Design in Weiß und Grau).
 - **Wie leicht sind Inhalte zu erstellen:** neues Projekt = eine neue Markdown-Datei in `content/projekte/`, Steckbrief oben, Text darunter. `git push` und GitHub Actions veröffentlicht automatisch.
 - **Benutzerfreundlichkeit und was du anders machen würdest:** das musst du nach deiner eigenen Erfahrung beantworten (z. B. Go-Templates sind am Anfang ungewohnt, Screenshots früher sammeln).
 - **KI-Einsatz offenlegen:** Ich habe Claude (KI) verwendet, um aus meinen Stichworten, dem Lebenslauf und den Repositories Texte vorzuformulieren und das Hugo-Grundgerüst samt Deployment zu erstellen. Die Texte habe ich danach geprüft und angepasst. Ergänze, wo die KI nicht geholfen hat oder falsch lag.

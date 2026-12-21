@@ -17,7 +17,7 @@ Danach ist die Seite unter http://localhost:1313 erreichbar und lädt bei jeder 
 | `content/` | Alle Texte als Markdown, eine Datei pro Seite |
 | `content/projekte/` | Eine Datei pro Projekt (Steckbrief oben im Front Matter) |
 | `layouts/` | Eigene HTML-Templates, kein fremdes Theme |
-| `assets/css/style.css` | Gestaltung (Farben angelehnt an eine Dartscheibe, Dark Mode) |
+| `assets/css/style.css` | Gestaltung (schlicht in Weiß und Grau, Dark Mode) |
 | `static/bilder/` | Screenshots, Fotos und Zertifikate |
 | `.github/workflows/hugo.yml` | Baut und veröffentlicht die Seite bei jedem Push auf `main` |
 
